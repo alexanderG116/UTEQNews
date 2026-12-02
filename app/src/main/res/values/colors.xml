@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="uteq_green">#0B7A1A</color>
+    <color name="uteq_green_dark">#064E10</color>
+    <color name="uteq_yellow">#F2C200</color>
+    <color name="fondo">#FFFFFF</color>
+    <color name="placeholder">#DDE5DD</color>
+    <color name="white">#FFFFFF</color>
+    <color name="texto_titulo">#444444</color>
+    <color name="texto_fecha">#333333</color>
+    <color name="enlace">#5E35B1</color>
+    <color name="divisor">#DDDDDD</color>
+    <color name="cat_institucional">#4E8B3A</color>
+    <color name="cat_academica">#C9C900</color>
+    <color name="cat_otra">#0B7A1A</color>
+</resources>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:layout_marginBottom="24dp"
+            android:contentDescription="UTEQ"
+            android:scaleType="fitCenter"
+            android:src="@drawable/logo_uteq_news" />
+
+        <Button
+            android:id="@+id/btnNoticias"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginBottom="14dp"
+            android:backgroundTint="@color/uteq_green"
+            android:text="Noticias UTEQ"
+            android:textColor="@color/white"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/btnVideos"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginBottom="14dp"
+            android:backgroundTint="@color/uteq_green"
+            android:text="Videos resúmenes semanales"
+            android:textColor="@color/white"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/btnRevistas"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:backgroundTint="@color/uteq_green"
+            android:text="Revistas mensuales"
+            android:textColor="@color/white"
+            android:textSize="18sp" />
+    </LinearLayout>
+</ScrollView>
