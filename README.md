@@ -1,17 +1,27 @@
 # UTEQ News (Android, Kotlin)
 
-App con ListView + adaptadores personalizados, Glide y SDK de Supabase.
+App móvil que muestra noticias, videos de resúmenes semanales y revistas mensuales de la UTEQ.
+Usa ListView con adaptadores personalizados, Glide y el SDK de Supabase.
 
-## Abrir
+## Cómo abrirla
 1. Android Studio -> File -> Open -> carpeta `UTEQNews`.
-2. Esperar el Gradle Sync (acepta instalar el SDK 35 si lo pide).
-3. Run en emulador o celular (necesita Internet).
-
-## Pantallas
-- Inicio: tres botones de acceso.
-- `NoticiasActivity`: últimas 10 noticias (tabla `noticias`, orden `fecha` desc).
-- `VideosActivity`: últimos 10 videos (tabla `videos_youtube`, orden `fecha` desc).
-- `RevistasActivity`: últimas 10 revistas (tabla `revistas`, orden `anio` y `mes` desc).
+2. Esperar el Gradle Sync.
+3. Ejecutar en un emulador o celular con internet.
 
 ## Supabase
-URL y publishable key en `SupabaseProvider.kt`.
+La URL y la clave pública están en `SupabaseProvider.kt`.
+Tablas: `noticias`, `videos_youtube`, `revistas`.
+
+## Capturas de pantalla
+
+### Inicio
+![Inicio](capturas/inicio.png)
+
+### Noticias UTEQ
+![Noticias](capturas/noticias.png)
+
+### Videos de resúmenes semanales
+![Videos](capturas/videos.png)
+
+### Revistas mensuales
+![Revistas](capturas/revistas.png)
